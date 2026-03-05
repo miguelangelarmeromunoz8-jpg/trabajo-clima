@@ -1,0 +1,54 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #e6ecee;
+    display: flex;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+    padding-top: 40px;
+}
+
+.app-card { 
+    background: white; 
+    padding: 2rem;
+    border-radius: 25px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+    width: 420px; 
+    text-align: center; 
+}
+
+form { display: flex; gap: 10px; margin-bottom: 20px; }
+input { flex: 1; padding: 12px; border: 1px solid #ddd; border-radius: 10px; }
+button { padding: 12px; background: #2563eb; color: white; border: none; border-radius: 10px; cursor: pointer; font-weight: bold; }
+
+/* Cuadro dinámico */
+.weather-box {
+    padding: 20px;
+    border-radius: 20px;
+    color: white;
+    transition: background 0.6s ease;
+    margin-bottom: 20px;
+}
+
+.frio { background: #3a86ff; }
+.normal { background: #ffbe0b; color: #333; }
+.calor { background: #ff595e; }
+
+/* Termómetro */
+.thermometer-track {
+    width: 100%;
+    background: rgba(255,255,255,0.3);
+    height: 12px;
+    border-radius: 10px;
+    margin: 15px 0;
+    overflow: hidden;
+}
+
+.thermometer-fill {
+    height: 100%;
+    background: white;
+    width: 0%; 
+    transition: width 1.5s ease-out;
+}
+
+.chart-container { height: 200px; margin-top: 10px; }

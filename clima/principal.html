@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Historial Climático Anual</title>
+    <link rel="stylesheet" href="styless/estilo.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="container">
+        <div class="app-card">
+            <h1>Clima Histórico</h1>
+            <form id="search-form">
+                <input type="text" id="city-input" placeholder="Ej: Calarcá, Colombia" required>
+                <button type="submit">Analizar Años</button>
+            </form>
+            
+            <div id="results"></div>
+            
+            <div class="chart-container">
+                <canvas id="tempChart"></canvas>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="logica/main.js"></script>
+</body>
+</html>
